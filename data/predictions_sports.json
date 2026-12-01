@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-01T02:59:13.976239+00:00",
+    "updated": "2026-12-01T20:42:12.137618+00:00",
     "version": "2.0.0",
     "engine": "TELO v2 \u2014 Margin-adjusted ELO with home advantage and season regression"
   },
@@ -1592,6 +1592,16 @@
           "home_score": 2,
           "away_score": 4,
           "draw_prob": 15.8
+        },
+        {
+          "home": "Espanyol",
+          "away": "Getafe",
+          "date": "2026-11-30",
+          "home_prob": 56.4,
+          "winner": null,
+          "home_score": 0,
+          "away_score": 0,
+          "draw_prob": 15.4
         }
       ]
     },
@@ -1936,7 +1946,7 @@
         },
         {
           "team": "Milan",
-          "rating": 1642.5,
+          "rating": 1647.4,
           "rank": 4
         },
         {
@@ -1961,7 +1971,7 @@
         },
         {
           "team": "Atalanta",
-          "rating": 1578.6,
+          "rating": 1584.2,
           "rank": 9
         },
         {
@@ -2015,18 +2025,18 @@
           "rank": 19
         },
         {
-          "team": "Cagliari",
-          "rating": 1444.8,
-          "rank": 20
-        },
-        {
           "team": "Spal",
           "rating": 1442.9,
-          "rank": 21
+          "rank": 20
         },
         {
           "team": "Pisa",
           "rating": 1441.1,
+          "rank": 21
+        },
+        {
+          "team": "Cagliari",
+          "rating": 1439.9,
           "rank": 22
         },
         {
@@ -2040,13 +2050,13 @@
           "rank": 24
         },
         {
-          "team": "Lecce",
-          "rating": 1420.7,
+          "team": "Parma",
+          "rating": 1416.2,
           "rank": 25
         },
         {
-          "team": "Parma",
-          "rating": 1416.2,
+          "team": "Lecce",
+          "rating": 1415.1,
           "rank": 26
         },
         {
@@ -2081,21 +2091,21 @@
           "home": "Como",
           "away": "Cagliari",
           "date": "2026-11-21",
-          "home_prob": 71.2,
+          "home_prob": 71.7,
           "winner": "Como",
           "home_score": 2,
           "away_score": 0,
-          "draw_prob": 10.7
+          "draw_prob": 10.5
         },
         {
           "home": "Lazio",
           "away": "Lecce",
           "date": "2026-11-21",
-          "home_prob": 81.2,
+          "home_prob": 81.6,
           "winner": "Lazio",
           "home_score": 3,
           "away_score": 0,
-          "draw_prob": 7.5
+          "draw_prob": 7.3
         },
         {
           "home": "Parma",
@@ -2151,21 +2161,21 @@
           "home": "Milan",
           "away": "Frosinone",
           "date": "2026-11-22",
-          "home_prob": 71.1,
+          "home_prob": 71.6,
           "winner": "Milan",
           "home_score": 5,
           "away_score": 1,
-          "draw_prob": 10.8
+          "draw_prob": 10.6
         },
         {
           "home": "Atalanta",
           "away": "Inter Milan",
           "date": "2026-11-22",
-          "home_prob": 28.5,
+          "home_prob": 29.0,
           "winner": null,
           "home_score": 4,
           "away_score": 4,
-          "draw_prob": 16.1
+          "draw_prob": 16.4
         },
         {
           "home": "Monza",
@@ -2256,6 +2266,26 @@
           "home_score": 3,
           "away_score": 0,
           "draw_prob": 19.7
+        },
+        {
+          "home": "Lecce",
+          "away": "Atalanta",
+          "date": "2026-11-30",
+          "home_prob": 31.8,
+          "winner": "Atalanta",
+          "home_score": 1,
+          "away_score": 2,
+          "draw_prob": 18.1
+        },
+        {
+          "home": "Cagliari",
+          "away": "Milan",
+          "date": "2026-11-30",
+          "home_prob": 28.3,
+          "winner": "Milan",
+          "home_score": 0,
+          "away_score": 1,
+          "draw_prob": 16.0
         }
       ]
     },
