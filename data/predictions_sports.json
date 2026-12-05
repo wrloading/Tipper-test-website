@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-04T18:51:22.246163+00:00",
+    "updated": "2026-12-05T01:39:56.123708+00:00",
     "version": "2.0.0",
     "engine": "TELO v2 \u2014 Margin-adjusted ELO with home advantage and season regression"
   },
@@ -1504,16 +1504,6 @@
       "upcoming": [],
       "recent": [
         {
-          "home": "Athletic Club",
-          "away": "Espanyol",
-          "date": "2026-11-20",
-          "home_prob": 66.7,
-          "winner": "Espanyol",
-          "home_score": 0,
-          "away_score": 1,
-          "draw_prob": 12.1
-        },
-        {
           "home": "Alaves",
           "away": "Deportivo La Coruna",
           "date": "2026-11-21",
@@ -1865,16 +1855,6 @@
       ],
       "upcoming": [],
       "recent": [
-        {
-          "home": "Bayern Munich",
-          "away": "FC Koln",
-          "date": "2026-11-20",
-          "home_prob": 85.3,
-          "winner": null,
-          "home_score": 1,
-          "away_score": 1,
-          "draw_prob": 5.8
-        },
         {
           "home": "Eintracht Frankfurt",
           "away": "Hoffenheim",
@@ -2559,16 +2539,6 @@
       ],
       "upcoming": [],
       "recent": [
-        {
-          "home": "Troyes",
-          "away": "Le Havre",
-          "date": "2026-11-20",
-          "home_prob": 52.5,
-          "winner": "Troyes",
-          "home_score": 3,
-          "away_score": 1,
-          "draw_prob": 16.3
-        },
         {
           "home": "Nice",
           "away": "Paris Saint-Germain",
