@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-08T05:06:32.763525+00:00",
+    "updated": "2026-12-08T16:48:03.387675+00:00",
     "version": "2.0.0",
     "engine": "TELO v2 \u2014 Margin-adjusted ELO with home advantage and season regression"
   },
@@ -1120,7 +1120,7 @@
           "home": "Leeds United",
           "away": "Ipswich Town",
           "date": "2026-12-05",
-          "home_prob": 56.7,
+          "home_prob": 56.6,
           "winner": "Leeds United",
           "home_score": 2,
           "away_score": 1,
@@ -1362,7 +1362,7 @@
         },
         {
           "team": "Deportivo La Coruna",
-          "rating": 1496.4,
+          "rating": 1496.5,
           "rank": 35
         },
         {
@@ -2081,7 +2081,7 @@
         },
         {
           "team": "Napoli",
-          "rating": 1607.3,
+          "rating": 1607.2,
           "rank": 7
         },
         {
@@ -2468,7 +2468,7 @@
         },
         {
           "team": "Toulouse",
-          "rating": 1504.3,
+          "rating": 1504.2,
           "rank": 12
         },
         {
