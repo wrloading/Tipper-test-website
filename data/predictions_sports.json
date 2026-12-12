@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-11T11:05:24.691220+00:00",
+    "updated": "2026-12-12T04:16:09.198002+00:00",
     "version": "2.0.0",
     "engine": "TELO v2 \u2014 Margin-adjusted ELO with home advantage and season regression"
   },
@@ -887,16 +887,6 @@
       "upcoming": [],
       "recent": [
         {
-          "home": "Nottingham Forest",
-          "away": "Chelsea",
-          "date": "2026-11-27",
-          "home_prob": 44.1,
-          "winner": "Nottingham Forest",
-          "home_score": 3,
-          "away_score": 2,
-          "draw_prob": 18.9
-        },
-        {
           "home": "Leeds United",
           "away": "Coventry City",
           "date": "2026-11-28",
@@ -1504,16 +1494,6 @@
       "upcoming": [],
       "recent": [
         {
-          "home": "Levante",
-          "away": "Santander",
-          "date": "2026-11-27",
-          "home_prob": 48.3,
-          "winner": "Santander",
-          "home_score": 1,
-          "away_score": 3,
-          "draw_prob": 18.2
-        },
-        {
           "home": "Real Betis",
           "away": "Vallecano",
           "date": "2026-11-28",
@@ -1866,16 +1846,6 @@
       "upcoming": [],
       "recent": [
         {
-          "home": "Werder Bremen",
-          "away": "M'gladbach",
-          "date": "2026-11-27",
-          "home_prob": 58.6,
-          "winner": null,
-          "home_score": 3,
-          "away_score": 3,
-          "draw_prob": 13.6
-        },
-        {
           "home": "FC Koln",
           "away": "Elversberg",
           "date": "2026-11-28",
@@ -2207,16 +2177,6 @@
       ],
       "upcoming": [],
       "recent": [
-        {
-          "home": "Venezia",
-          "away": "Bologna",
-          "date": "2026-11-27",
-          "home_prob": 28.4,
-          "winner": null,
-          "home_score": 0,
-          "away_score": 0,
-          "draw_prob": 16.1
-        },
         {
           "home": "Frosinone",
           "away": "Parma",
@@ -2559,16 +2519,6 @@
       ],
       "upcoming": [],
       "recent": [
-        {
-          "home": "Brest",
-          "away": "Paris FC",
-          "date": "2026-11-27",
-          "home_prob": 49.8,
-          "winner": "Brest",
-          "home_score": 1,
-          "away_score": 0,
-          "draw_prob": 17.3
-        },
         {
           "home": "Angers",
           "away": "Lens",
