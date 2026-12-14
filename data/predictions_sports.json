@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-13T23:54:44.468845+00:00",
+    "updated": "2026-12-14T13:03:34.174400+00:00",
     "version": "2.0.0",
     "engine": "TELO v2 \u2014 Margin-adjusted ELO with home advantage and season regression"
   },
@@ -887,66 +887,6 @@
       "upcoming": [],
       "recent": [
         {
-          "home": "Everton",
-          "away": "Liverpool",
-          "date": "2026-11-29",
-          "home_prob": 26.4,
-          "winner": null,
-          "home_score": 1,
-          "away_score": 1,
-          "draw_prob": 13.5
-        },
-        {
-          "home": "Brighton & Hove Albion",
-          "away": "Newcastle",
-          "date": "2026-11-29",
-          "home_prob": 54.2,
-          "winner": "Newcastle",
-          "home_score": 0,
-          "away_score": 1,
-          "draw_prob": 15.4
-        },
-        {
-          "home": "Crystal Palace",
-          "away": "Hull City",
-          "date": "2026-11-29",
-          "home_prob": 38.1,
-          "winner": "Hull City",
-          "home_score": 2,
-          "away_score": 3,
-          "draw_prob": 19.6
-        },
-        {
-          "home": "Fulham",
-          "away": "Bournemouth",
-          "date": "2026-11-29",
-          "home_prob": 42.2,
-          "winner": "Bournemouth",
-          "home_score": 1,
-          "away_score": 2,
-          "draw_prob": 19.6
-        },
-        {
-          "home": "Sunderland",
-          "away": "Tottenham",
-          "date": "2026-11-29",
-          "home_prob": 37.8,
-          "winner": "Tottenham",
-          "home_score": 0,
-          "away_score": 2,
-          "draw_prob": 19.4
-        },
-        {
-          "home": "Arsenal",
-          "away": "Manchester City",
-          "date": "2026-11-29",
-          "home_prob": 45.0,
-          "winner": null,
-          "home_score": 2,
-          "away_score": 2,
-          "draw_prob": 18.6
-        },
-        {
           "home": "Coventry City",
           "away": "Ipswich Town",
           "date": "2026-12-01",
@@ -1464,46 +1404,6 @@
       "upcoming": [],
       "recent": [
         {
-          "home": "Valencia",
-          "away": "Osasuna",
-          "date": "2026-11-29",
-          "home_prob": 61.2,
-          "winner": null,
-          "home_score": 1,
-          "away_score": 1,
-          "draw_prob": 13.8
-        },
-        {
-          "home": "Deportivo La Coruna",
-          "away": "Barcelona",
-          "date": "2026-11-29",
-          "home_prob": 22.1,
-          "winner": "Barcelona",
-          "home_score": 1,
-          "away_score": 5,
-          "draw_prob": 12.5
-        },
-        {
-          "home": "Celta Vigo",
-          "away": "Villarreal",
-          "date": "2026-11-29",
-          "home_prob": 36.1,
-          "winner": "Villarreal",
-          "home_score": 1,
-          "away_score": 2,
-          "draw_prob": 19.8
-        },
-        {
-          "home": "Sociedad",
-          "away": "Sevilla",
-          "date": "2026-11-29",
-          "home_prob": 51.4,
-          "winner": "Sevilla",
-          "home_score": 2,
-          "away_score": 4,
-          "draw_prob": 17.1
-        },
-        {
           "home": "Espanyol",
           "away": "Getafe",
           "date": "2026-11-30",
@@ -1776,36 +1676,6 @@
       "upcoming": [],
       "recent": [
         {
-          "home": "Freiburg",
-          "away": "RB Leipzig",
-          "date": "2026-11-29",
-          "home_prob": 40.2,
-          "winner": null,
-          "home_score": 2,
-          "away_score": 2,
-          "draw_prob": 19.9
-        },
-        {
-          "home": "Hoffenheim",
-          "away": "Augsburg",
-          "date": "2026-11-29",
-          "home_prob": 47.6,
-          "winner": "Augsburg",
-          "home_score": 0,
-          "away_score": 4,
-          "draw_prob": 17.2
-        },
-        {
-          "home": "Borussia Dortmund",
-          "away": "Bayer Leverkusen",
-          "date": "2026-11-29",
-          "home_prob": 48.4,
-          "winner": "Bayer Leverkusen",
-          "home_score": 1,
-          "away_score": 2,
-          "draw_prob": 16.9
-        },
-        {
           "home": "Bayern Munich",
           "away": "Paderborn",
           "date": "2026-12-04",
@@ -2057,46 +1927,6 @@
       ],
       "upcoming": [],
       "recent": [
-        {
-          "home": "Udinese",
-          "away": "Fiorentina",
-          "date": "2026-11-29",
-          "home_prob": 40.4,
-          "winner": "Udinese",
-          "home_score": 1,
-          "away_score": 0,
-          "draw_prob": 22.2
-        },
-        {
-          "home": "Sassuolo",
-          "away": "Napoli",
-          "date": "2026-11-29",
-          "home_prob": 26.3,
-          "winner": null,
-          "home_score": 0,
-          "away_score": 0,
-          "draw_prob": 14.9
-        },
-        {
-          "home": "AS Roma",
-          "away": "Monza",
-          "date": "2026-11-29",
-          "home_prob": 78.1,
-          "winner": "AS Roma",
-          "home_score": 4,
-          "away_score": 0,
-          "draw_prob": 8.5
-        },
-        {
-          "home": "Como",
-          "away": "Juventus",
-          "date": "2026-11-29",
-          "home_prob": 43.5,
-          "winner": "Como",
-          "home_score": 3,
-          "away_score": 0,
-          "draw_prob": 20.8
-        },
         {
           "home": "Lecce",
           "away": "Atalanta",
@@ -2369,36 +2199,6 @@
       ],
       "upcoming": [],
       "recent": [
-        {
-          "home": "Auxerre",
-          "away": "Olympique de Marseille",
-          "date": "2026-11-29",
-          "home_prob": 33.2,
-          "winner": "Olympique de Marseille",
-          "home_score": 0,
-          "away_score": 2,
-          "draw_prob": 17.4
-        },
-        {
-          "home": "Toulouse",
-          "away": "Rennes",
-          "date": "2026-11-29",
-          "home_prob": 43.3,
-          "winner": "Toulouse",
-          "home_score": 3,
-          "away_score": 2,
-          "draw_prob": 19.7
-        },
-        {
-          "home": "Olympique Lyonnais",
-          "away": "AS Monaco",
-          "date": "2026-11-29",
-          "home_prob": 47.1,
-          "winner": "AS Monaco",
-          "home_score": 1,
-          "away_score": 3,
-          "draw_prob": 18.3
-        },
         {
           "home": "Toulouse",
           "away": "Paris Saint-Germain",
