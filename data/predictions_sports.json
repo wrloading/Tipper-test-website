@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-14T13:03:34.174400+00:00",
+    "updated": "2026-12-15T10:48:01.813118+00:00",
     "version": "2.0.0",
     "engine": "TELO v2 \u2014 Margin-adjusted ELO with home advantage and season regression"
   },
@@ -620,7 +620,7 @@
         },
         {
           "team": "Arsenal",
-          "rating": 1720.0,
+          "rating": 1725.0,
           "rank": 2
         },
         {
@@ -630,37 +630,37 @@
         },
         {
           "team": "Aston Villa",
-          "rating": 1579.2,
+          "rating": 1596.9,
           "rank": 4
         },
         {
           "team": "Brighton & Hove Albion",
-          "rating": 1571.0,
+          "rating": 1574.3,
           "rank": 5
         },
         {
-          "team": "Tottenham",
-          "rating": 1566.6,
+          "team": "Newcastle",
+          "rating": 1564.3,
           "rank": 6
         },
         {
-          "team": "Newcastle",
-          "rating": 1550.6,
+          "team": "Brentford",
+          "rating": 1560.4,
           "rank": 7
         },
         {
-          "team": "Brentford",
-          "rating": 1549.1,
+          "team": "Tottenham",
+          "rating": 1557.3,
           "rank": 8
         },
         {
           "team": "Hull City",
-          "rating": 1539.1,
+          "rating": 1548.4,
           "rank": 9
         },
         {
           "team": "Bournemouth",
-          "rating": 1539.0,
+          "rating": 1534.0,
           "rank": 10
         },
         {
@@ -670,7 +670,7 @@
         },
         {
           "team": "Manchester United",
-          "rating": 1525.1,
+          "rating": 1518.1,
           "rank": 12
         },
         {
@@ -809,43 +809,43 @@
           "rank": 39
         },
         {
-          "team": "Fulham",
-          "rating": 1476.7,
+          "team": "Leicester City",
+          "rating": 1475.8,
           "rank": 40
         },
         {
-          "team": "Leicester City",
-          "rating": 1475.8,
+          "team": "Fulham",
+          "rating": 1465.5,
           "rank": 41
-        },
-        {
-          "team": "Coventry City",
-          "rating": 1468.5,
-          "rank": 42
-        },
-        {
-          "team": "Ipswich Town",
-          "rating": 1466.7,
-          "rank": 43
         },
         {
           "team": "Sunderland",
           "rating": 1464.8,
-          "rank": 44
+          "rank": 42
         },
         {
-          "team": "Everton",
-          "rating": 1450.4,
-          "rank": 45
+          "team": "Ipswich Town",
+          "rating": 1453.0,
+          "rank": 43
+        },
+        {
+          "team": "Coventry City",
+          "rating": 1450.7,
+          "rank": 44
         },
         {
           "team": "West Bromwich Albion",
           "rating": 1449.9,
-          "rank": 46
+          "rank": 45
         },
         {
           "team": "Crystal Palace",
-          "rating": 1440.5,
+          "rating": 1447.5,
+          "rank": 46
+        },
+        {
+          "team": "Everton",
+          "rating": 1447.1,
           "rank": 47
         },
         {
@@ -890,31 +890,31 @@
           "home": "Coventry City",
           "away": "Ipswich Town",
           "date": "2026-12-01",
-          "home_prob": 51.5,
+          "home_prob": 51.0,
           "winner": "Coventry City",
           "home_score": 2,
           "away_score": 0,
-          "draw_prob": 16.3
+          "draw_prob": 16.5
         },
         {
           "home": "Chelsea",
           "away": "Crystal Palace",
           "date": "2026-12-02",
-          "home_prob": 63.6,
+          "home_prob": 62.7,
           "winner": "Chelsea",
           "home_score": 2,
           "away_score": 1,
-          "draw_prob": 12.4
+          "draw_prob": 12.7
         },
         {
           "home": "Hull City",
           "away": "Nottingham Forest",
           "date": "2026-12-02",
-          "home_prob": 59.5,
+          "home_prob": 60.8,
           "winner": null,
           "home_score": 1,
           "away_score": 1,
-          "draw_prob": 13.7
+          "draw_prob": 13.3
         },
         {
           "home": "Liverpool",
@@ -940,51 +940,51 @@
           "home": "Aston Villa",
           "away": "Everton",
           "date": "2026-12-02",
-          "home_prob": 68.4,
+          "home_prob": 70.9,
           "winner": "Aston Villa",
           "home_score": 2,
           "away_score": 1,
-          "draw_prob": 11.0
+          "draw_prob": 10.3
         },
         {
           "home": "Bournemouth",
           "away": "Brighton & Hove Albion",
           "date": "2026-12-02",
-          "home_prob": 46.6,
+          "home_prob": 45.4,
           "winner": null,
           "home_score": 0,
           "away_score": 0,
-          "draw_prob": 18.0
+          "draw_prob": 18.4
         },
         {
           "home": "Brentford",
           "away": "Arsenal",
           "date": "2026-12-02",
-          "home_prob": 31.3,
+          "home_prob": 31.9,
           "winner": null,
           "home_score": 1,
           "away_score": 1,
-          "draw_prob": 15.8
+          "draw_prob": 16.1
         },
         {
           "home": "Newcastle",
           "away": "Manchester United",
           "date": "2026-12-02",
-          "home_prob": 54.9,
+          "home_prob": 57.8,
           "winner": "Newcastle",
           "home_score": 2,
           "away_score": 1,
-          "draw_prob": 15.1
+          "draw_prob": 14.2
         },
         {
           "home": "Tottenham",
           "away": "Fulham",
           "date": "2026-12-03",
-          "home_prob": 63.6,
+          "home_prob": 63.9,
           "winner": null,
           "home_score": 1,
           "away_score": 1,
-          "draw_prob": 12.4
+          "draw_prob": 12.3
         },
         {
           "home": "Chelsea",
@@ -1000,91 +1000,191 @@
           "home": "Aston Villa",
           "away": "Crystal Palace",
           "date": "2026-12-05",
-          "home_prob": 69.6,
+          "home_prob": 70.8,
           "winner": null,
           "home_score": 3,
           "away_score": 3,
-          "draw_prob": 10.6
+          "draw_prob": 10.3
         },
         {
           "home": "Bournemouth",
           "away": "Hull City",
           "date": "2026-12-05",
-          "home_prob": 51.3,
+          "home_prob": 49.2,
           "winner": "Hull City",
           "home_score": 0,
           "away_score": 2,
-          "draw_prob": 16.3
+          "draw_prob": 17.1
         },
         {
           "home": "Leeds United",
           "away": "Ipswich Town",
           "date": "2026-12-05",
-          "home_prob": 56.6,
+          "home_prob": 58.5,
           "winner": "Leeds United",
           "home_score": 2,
           "away_score": 1,
-          "draw_prob": 14.6
+          "draw_prob": 14.0
         },
         {
           "home": "Manchester United",
           "away": "Coventry City",
           "date": "2026-12-05",
-          "home_prob": 59.2,
+          "home_prob": 60.7,
           "winner": "Manchester United",
           "home_score": 3,
           "away_score": 1,
-          "draw_prob": 13.8
+          "draw_prob": 13.3
         },
         {
           "home": "Nottingham Forest",
           "away": "Brighton & Hove Albion",
           "date": "2026-12-05",
-          "home_prob": 38.8,
+          "home_prob": 38.5,
           "winner": null,
           "home_score": 0,
           "away_score": 0,
-          "draw_prob": 20.0
+          "draw_prob": 19.8
         },
         {
           "home": "Brentford",
           "away": "Manchester City",
           "date": "2026-12-05",
-          "home_prob": 27.2,
+          "home_prob": 28.3,
           "winner": null,
           "home_score": 1,
           "away_score": 1,
-          "draw_prob": 13.9
+          "draw_prob": 14.4
         },
         {
           "home": "Everton",
           "away": "Fulham",
           "date": "2026-12-06",
-          "home_prob": 47.5,
+          "home_prob": 48.6,
           "winner": null,
           "home_score": 2,
           "away_score": 2,
-          "draw_prob": 17.7
+          "draw_prob": 17.3
         },
         {
           "home": "Newcastle",
           "away": "Sunderland",
           "date": "2026-12-06",
-          "home_prob": 63.1,
+          "home_prob": 64.9,
           "winner": "Sunderland",
           "home_score": 0,
           "away_score": 1,
-          "draw_prob": 12.6
+          "draw_prob": 12.0
         },
         {
           "home": "Tottenham",
           "away": "Arsenal",
           "date": "2026-12-06",
-          "home_prob": 33.0,
+          "home_prob": 31.6,
           "winner": null,
           "home_score": 1,
           "away_score": 1,
-          "draw_prob": 16.7
+          "draw_prob": 16.0
+        },
+        {
+          "home": "Fulham",
+          "away": "Brentford",
+          "date": "2026-12-12",
+          "home_prob": 38.4,
+          "winner": "Brentford",
+          "home_score": 0,
+          "away_score": 2,
+          "draw_prob": 19.8
+        },
+        {
+          "home": "Ipswich Town",
+          "away": "Newcastle",
+          "date": "2026-12-12",
+          "home_prob": 36.9,
+          "winner": "Newcastle",
+          "home_score": 0,
+          "away_score": 3,
+          "draw_prob": 18.9
+        },
+        {
+          "home": "Liverpool",
+          "away": "Leeds United",
+          "date": "2026-12-12",
+          "home_prob": 73.0,
+          "winner": null,
+          "home_score": 0,
+          "away_score": 0,
+          "draw_prob": 9.6
+        },
+        {
+          "home": "Manchester City",
+          "away": "Chelsea",
+          "date": "2026-12-12",
+          "home_prob": 79.2,
+          "winner": null,
+          "home_score": 3,
+          "away_score": 3,
+          "draw_prob": 7.8
+        },
+        {
+          "home": "Arsenal",
+          "away": "Bournemouth",
+          "date": "2026-12-13",
+          "home_prob": 75.2,
+          "winner": "Arsenal",
+          "home_score": 4,
+          "away_score": 1,
+          "draw_prob": 9.0
+        },
+        {
+          "home": "Brighton & Hove Albion",
+          "away": "Everton",
+          "date": "2026-12-13",
+          "home_prob": 68.3,
+          "winner": "Brighton & Hove Albion",
+          "home_score": 2,
+          "away_score": 1,
+          "draw_prob": 11.0
+        },
+        {
+          "home": "Sunderland",
+          "away": "Nottingham Forest",
+          "date": "2026-12-13",
+          "home_prob": 49.0,
+          "winner": null,
+          "home_score": 2,
+          "away_score": 2,
+          "draw_prob": 17.1
+        },
+        {
+          "home": "Coventry City",
+          "away": "Aston Villa",
+          "date": "2026-12-13",
+          "home_prob": 33.7,
+          "winner": "Aston Villa",
+          "home_score": 0,
+          "away_score": 6,
+          "draw_prob": 17.0
+        },
+        {
+          "home": "Crystal Palace",
+          "away": "Manchester United",
+          "date": "2026-12-13",
+          "home_prob": 41.0,
+          "winner": "Crystal Palace",
+          "home_score": 2,
+          "away_score": 1,
+          "draw_prob": 20.1
+        },
+        {
+          "home": "Hull City",
+          "away": "Tottenham",
+          "date": "2026-12-14",
+          "home_prob": 50.0,
+          "winner": "Hull City",
+          "home_score": 2,
+          "away_score": 0,
+          "draw_prob": 16.8
         }
       ]
     },
@@ -1092,12 +1192,12 @@
       "ratings": [
         {
           "team": "Barcelona",
-          "rating": 1775.2,
+          "rating": 1782.1,
           "rank": 1
         },
         {
           "team": "Real Madrid",
-          "rating": 1771.7,
+          "rating": 1774.6,
           "rank": 2
         },
         {
@@ -1111,13 +1211,13 @@
           "rank": 4
         },
         {
-          "team": "Girona",
-          "rating": 1576.0,
+          "team": "Villarreal",
+          "rating": 1579.6,
           "rank": 5
         },
         {
-          "team": "Villarreal",
-          "rating": 1574.3,
+          "team": "Girona",
+          "rating": 1576.0,
           "rank": 6
         },
         {
@@ -1126,13 +1226,13 @@
           "rank": 7
         },
         {
-          "team": "Sevilla",
-          "rating": 1535.9,
+          "team": "Sociedad",
+          "rating": 1536.2,
           "rank": 8
         },
         {
-          "team": "Sociedad",
-          "rating": 1531.2,
+          "team": "Sevilla",
+          "rating": 1535.9,
           "rank": 9
         },
         {
@@ -1331,13 +1431,13 @@
           "rank": 48
         },
         {
-          "team": "Vallecano",
-          "rating": 1466.6,
+          "team": "Las Palmas",
+          "rating": 1464.8,
           "rank": 49
         },
         {
-          "team": "Las Palmas",
-          "rating": 1464.8,
+          "team": "Vallecano",
+          "rating": 1461.3,
           "rank": 50
         },
         {
@@ -1367,7 +1467,7 @@
         },
         {
           "team": "Osasuna",
-          "rating": 1436.0,
+          "rating": 1433.1,
           "rank": 56
         },
         {
@@ -1376,18 +1476,18 @@
           "rank": 57
         },
         {
-          "team": "Malaga",
-          "rating": 1419.0,
+          "team": "Cadiz",
+          "rating": 1412.2,
           "rank": 58
         },
         {
-          "team": "Cadiz",
-          "rating": 1412.2,
+          "team": "Malaga",
+          "rating": 1412.1,
           "rank": 59
         },
         {
           "team": "Getafe",
-          "rating": 1407.4,
+          "rating": 1402.4,
           "rank": 60
         },
         {
@@ -1404,34 +1504,24 @@
       "upcoming": [],
       "recent": [
         {
-          "home": "Espanyol",
-          "away": "Getafe",
-          "date": "2026-11-30",
-          "home_prob": 58.5,
-          "winner": null,
-          "home_score": 0,
-          "away_score": 0,
-          "draw_prob": 14.7
-        },
-        {
           "home": "Sociedad",
           "away": "Real Madrid",
           "date": "2026-12-02",
-          "home_prob": 25.4,
+          "home_prob": 25.6,
           "winner": "Real Madrid",
           "home_score": 0,
           "away_score": 4,
-          "draw_prob": 14.1
+          "draw_prob": 14.2
         },
         {
           "home": "Barcelona",
           "away": "Atletico Madrid",
           "date": "2026-12-02",
-          "home_prob": 68.1,
+          "home_prob": 69.0,
           "winner": "Barcelona",
           "home_score": 2,
           "away_score": 1,
-          "draw_prob": 11.6
+          "draw_prob": 11.4
         },
         {
           "home": "Alaves",
@@ -1457,17 +1547,17 @@
           "home": "Vallecano",
           "away": "Levante",
           "date": "2026-12-05",
-          "home_prob": 53.2,
+          "home_prob": 52.5,
           "winner": "Vallecano",
           "home_score": 2,
           "away_score": 1,
-          "draw_prob": 16.5
+          "draw_prob": 16.7
         },
         {
           "home": "Villarreal",
           "away": "Sociedad",
           "date": "2026-12-05",
-          "home_prob": 58.1,
+          "home_prob": 58.2,
           "winner": "Villarreal",
           "home_score": 3,
           "away_score": 1,
@@ -1477,41 +1567,41 @@
           "home": "Barcelona",
           "away": "Celta Vigo",
           "date": "2026-12-05",
-          "home_prob": 86.2,
+          "home_prob": 86.6,
           "winner": "Barcelona",
           "home_score": 4,
           "away_score": 1,
-          "draw_prob": 6.0
+          "draw_prob": 5.8
         },
         {
           "home": "Osasuna",
           "away": "Elche",
           "date": "2026-12-06",
-          "home_prob": 53.8,
+          "home_prob": 53.4,
           "winner": "Osasuna",
           "home_score": 2,
           "away_score": 0,
-          "draw_prob": 16.3
+          "draw_prob": 16.4
         },
         {
           "home": "Athletic Club",
           "away": "Real Madrid",
           "date": "2026-12-06",
-          "home_prob": 28.3,
+          "home_prob": 28.0,
           "winner": null,
           "home_score": 1,
           "away_score": 1,
-          "draw_prob": 15.4
+          "draw_prob": 15.3
         },
         {
           "home": "Getafe",
           "away": "Valencia",
           "date": "2026-12-06",
-          "home_prob": 38.7,
+          "home_prob": 38.3,
           "winner": "Valencia",
           "home_score": 0,
           "away_score": 3,
-          "draw_prob": 21.6
+          "draw_prob": 21.3
         },
         {
           "home": "Atletico Madrid",
@@ -1527,11 +1617,111 @@
           "home": "Sevilla",
           "away": "Malaga",
           "date": "2026-12-07",
-          "home_prob": 67.7,
+          "home_prob": 68.5,
           "winner": "Sevilla",
           "home_score": 6,
           "away_score": 1,
-          "draw_prob": 11.8
+          "draw_prob": 11.5
+        },
+        {
+          "home": "Elche",
+          "away": "Sevilla",
+          "date": "2026-12-11",
+          "home_prob": 37.2,
+          "winner": null,
+          "home_score": 0,
+          "away_score": 0,
+          "draw_prob": 20.6
+        },
+        {
+          "home": "Levante",
+          "away": "Alaves",
+          "date": "2026-12-12",
+          "home_prob": 49.5,
+          "winner": null,
+          "home_score": 3,
+          "away_score": 3,
+          "draw_prob": 17.8
+        },
+        {
+          "home": "Villarreal",
+          "away": "Vallecano",
+          "date": "2026-12-12",
+          "home_prob": 67.8,
+          "winner": "Villarreal",
+          "home_score": 2,
+          "away_score": 0,
+          "draw_prob": 11.7
+        },
+        {
+          "home": "Malaga",
+          "away": "Barcelona",
+          "date": "2026-12-12",
+          "home_prob": 15.1,
+          "winner": "Barcelona",
+          "home_score": 0,
+          "away_score": 6,
+          "draw_prob": 9.3
+        },
+        {
+          "home": "Real Betis",
+          "away": "Santander",
+          "date": "2026-12-12",
+          "home_prob": 66.4,
+          "winner": null,
+          "home_score": 1,
+          "away_score": 1,
+          "draw_prob": 12.2
+        },
+        {
+          "home": "Atletico Madrid",
+          "away": "Valencia",
+          "date": "2026-12-13",
+          "home_prob": 71.7,
+          "winner": null,
+          "home_score": 2,
+          "away_score": 2,
+          "draw_prob": 10.5
+        },
+        {
+          "home": "Deportivo La Coruna",
+          "away": "Athletic Club",
+          "date": "2026-12-13",
+          "home_prob": 42.6,
+          "winner": null,
+          "home_score": 1,
+          "away_score": 1,
+          "draw_prob": 20.4
+        },
+        {
+          "home": "Sociedad",
+          "away": "Getafe",
+          "date": "2026-12-13",
+          "home_prob": 69.6,
+          "winner": "Sociedad",
+          "home_score": 2,
+          "away_score": 0,
+          "draw_prob": 11.2
+        },
+        {
+          "home": "Real Madrid",
+          "away": "Osasuna",
+          "date": "2026-12-13",
+          "home_prob": 87.1,
+          "winner": "Real Madrid",
+          "home_score": 5,
+          "away_score": 0,
+          "draw_prob": 5.7
+        },
+        {
+          "home": "Espanyol",
+          "away": "Celta Vigo",
+          "date": "2026-12-14",
+          "home_prob": 52.6,
+          "winner": null,
+          "home_score": 1,
+          "away_score": 1,
+          "draw_prob": 16.7
         }
       ]
     },
@@ -1539,32 +1729,32 @@
       "ratings": [
         {
           "team": "Bayern Munich",
-          "rating": 1737.0,
+          "rating": 1720.9,
           "rank": 1
         },
         {
           "team": "Bayer Leverkusen",
-          "rating": 1691.1,
+          "rating": 1700.2,
           "rank": 2
         },
         {
           "team": "Borussia Dortmund",
-          "rating": 1663.9,
+          "rating": 1668.4,
           "rank": 3
         },
         {
           "team": "RB Leipzig",
-          "rating": 1646.1,
+          "rating": 1627.0,
           "rank": 4
         },
         {
           "team": "Stuttgart",
-          "rating": 1590.5,
+          "rating": 1593.2,
           "rank": 5
         },
         {
           "team": "Freiburg",
-          "rating": 1562.2,
+          "rating": 1576.9,
           "rank": 6
         },
         {
@@ -1573,23 +1763,23 @@
           "rank": 7
         },
         {
-          "team": "Augsburg",
-          "rating": 1510.9,
+          "team": "Elversberg",
+          "rating": 1515.5,
           "rank": 8
+        },
+        {
+          "team": "Augsburg",
+          "rating": 1506.4,
+          "rank": 9
         },
         {
           "team": "Heidenheim",
           "rating": 1502.4,
-          "rank": 9
-        },
-        {
-          "team": "Elversberg",
-          "rating": 1500.0,
           "rank": 10
         },
         {
-          "team": "Mainz",
-          "rating": 1497.1,
+          "team": "Hoffenheim",
+          "rating": 1494.0,
           "rank": 11
         },
         {
@@ -1598,13 +1788,13 @@
           "rank": 12
         },
         {
-          "team": "Werder Bremen",
-          "rating": 1482.6,
+          "team": "Mainz",
+          "rating": 1482.5,
           "rank": 13
         },
         {
-          "team": "Hoffenheim",
-          "rating": 1478.0,
+          "team": "Werder Bremen",
+          "rating": 1473.4,
           "rank": 14
         },
         {
@@ -1613,48 +1803,48 @@
           "rank": 15
         },
         {
-          "team": "Hamburg",
-          "rating": 1469.3,
+          "team": "St Pauli",
+          "rating": 1453.6,
           "rank": 16
         },
         {
-          "team": "Paderborn",
-          "rating": 1454.4,
+          "team": "Hamburg",
+          "rating": 1453.2,
           "rank": 17
-        },
-        {
-          "team": "St Pauli",
-          "rating": 1453.6,
-          "rank": 18
         },
         {
           "team": "Bielefeld",
           "rating": 1450.7,
+          "rank": 18
+        },
+        {
+          "team": "FC Koln",
+          "rating": 1441.4,
           "rank": 19
+        },
+        {
+          "team": "Paderborn",
+          "rating": 1438.9,
+          "rank": 20
         },
         {
           "team": "M'gladbach",
           "rating": 1438.4,
-          "rank": 20
-        },
-        {
-          "team": "Union Berlin",
-          "rating": 1430.7,
           "rank": 21
         },
         {
-          "team": "Greuther Furth",
+          "team": "Union Berlin",
           "rating": 1427.9,
           "rank": 22
         },
         {
-          "team": "Bochum",
-          "rating": 1422.7,
+          "team": "Greuther Furth",
+          "rating": 1427.9,
           "rank": 23
         },
         {
-          "team": "FC Koln",
-          "rating": 1422.2,
+          "team": "Bochum",
+          "rating": 1422.7,
           "rank": 24
         },
         {
@@ -1664,7 +1854,7 @@
         },
         {
           "team": "Schalke 04",
-          "rating": 1381.2,
+          "rating": 1397.2,
           "rank": 26
         },
         {
@@ -1689,81 +1879,171 @@
           "home": "Augsburg",
           "away": "FC Koln",
           "date": "2026-12-05",
-          "home_prob": 64.4,
+          "home_prob": 61.4,
           "winner": "Augsburg",
           "home_score": 2,
           "away_score": 0,
-          "draw_prob": 11.9
+          "draw_prob": 12.8
         },
         {
           "home": "Freiburg",
           "away": "Hoffenheim",
           "date": "2026-12-05",
-          "home_prob": 63.9,
+          "home_prob": 63.7,
           "winner": null,
           "home_score": 1,
           "away_score": 1,
-          "draw_prob": 12.0
+          "draw_prob": 12.1
         },
         {
           "home": "Bayer Leverkusen",
           "away": "M'gladbach",
           "date": "2026-12-05",
-          "home_prob": 81.4,
+          "home_prob": 82.1,
           "winner": "Bayer Leverkusen",
           "home_score": 3,
           "away_score": 1,
-          "draw_prob": 7.0
+          "draw_prob": 6.8
         },
         {
           "home": "RB Leipzig",
           "away": "Mainz",
           "date": "2026-12-05",
-          "home_prob": 71.6,
+          "home_prob": 71.1,
           "winner": "Mainz",
           "home_score": 1,
           "away_score": 3,
-          "draw_prob": 9.8
+          "draw_prob": 9.9
         },
         {
           "home": "Union Berlin",
           "away": "Hamburg",
           "date": "2026-12-05",
-          "home_prob": 46.7,
+          "home_prob": 48.7,
           "winner": "Hamburg",
           "home_score": 1,
           "away_score": 2,
-          "draw_prob": 17.5
+          "draw_prob": 16.8
         },
         {
           "home": "Eintracht Frankfurt",
           "away": "Werder Bremen",
           "date": "2026-12-05",
-          "home_prob": 59.2,
+          "home_prob": 60.4,
           "winner": "Eintracht Frankfurt",
           "home_score": 2,
           "away_score": 1,
-          "draw_prob": 13.4
+          "draw_prob": 13.0
         },
         {
           "home": "Schalke 04",
           "away": "Borussia Dortmund",
           "date": "2026-12-06",
-          "home_prob": 21.6,
+          "home_prob": 22.6,
           "winner": "Borussia Dortmund",
           "home_score": 0,
           "away_score": 1,
-          "draw_prob": 11.0
+          "draw_prob": 11.4
         },
         {
           "home": "Elversberg",
           "away": "Stuttgart",
           "date": "2026-12-06",
-          "home_prob": 39.5,
+          "home_prob": 41.0,
           "winner": "Elversberg",
           "home_score": 5,
           "away_score": 2,
-          "draw_prob": 19.7
+          "draw_prob": 19.6
+        },
+        {
+          "home": "Hamburg",
+          "away": "Schalke 04",
+          "date": "2026-12-11",
+          "home_prob": 60.2,
+          "winner": "Schalke 04",
+          "home_score": 1,
+          "away_score": 3,
+          "draw_prob": 13.1
+        },
+        {
+          "home": "Borussia Dortmund",
+          "away": "Augsburg",
+          "date": "2026-12-12",
+          "home_prob": 73.0,
+          "winner": "Borussia Dortmund",
+          "home_score": 4,
+          "away_score": 2,
+          "draw_prob": 9.4
+        },
+        {
+          "home": "FC Koln",
+          "away": "RB Leipzig",
+          "date": "2026-12-12",
+          "home_prob": 30.6,
+          "winner": "FC Koln",
+          "home_score": 4,
+          "away_score": 1,
+          "draw_prob": 14.9
+        },
+        {
+          "home": "Paderborn",
+          "away": "Elversberg",
+          "date": "2026-12-12",
+          "home_prob": 41.2,
+          "winner": "Elversberg",
+          "home_score": 1,
+          "away_score": 4,
+          "draw_prob": 19.5
+        },
+        {
+          "home": "Stuttgart",
+          "away": "Union Berlin",
+          "date": "2026-12-12",
+          "home_prob": 73.4,
+          "winner": "Stuttgart",
+          "home_score": 2,
+          "away_score": 1,
+          "draw_prob": 9.3
+        },
+        {
+          "home": "M'gladbach",
+          "away": "Eintracht Frankfurt",
+          "date": "2026-12-12",
+          "home_prob": 39.3,
+          "winner": null,
+          "home_score": 2,
+          "away_score": 2,
+          "draw_prob": 19.5
+        },
+        {
+          "home": "Mainz",
+          "away": "Freiburg",
+          "date": "2026-12-13",
+          "home_prob": 39.2,
+          "winner": "Freiburg",
+          "home_score": 1,
+          "away_score": 4,
+          "draw_prob": 19.5
+        },
+        {
+          "home": "Hoffenheim",
+          "away": "Bayern Munich",
+          "date": "2026-12-13",
+          "home_prob": 26.6,
+          "winner": "Hoffenheim",
+          "home_score": 3,
+          "away_score": 1,
+          "draw_prob": 13.1
+        },
+        {
+          "home": "Werder Bremen",
+          "away": "Bayer Leverkusen",
+          "date": "2026-12-13",
+          "home_prob": 26.6,
+          "winner": "Bayer Leverkusen",
+          "home_score": 0,
+          "away_score": 3,
+          "draw_prob": 13.1
         }
       ]
     },
@@ -1776,12 +2056,12 @@
         },
         {
           "team": "AS Roma",
-          "rating": 1696.5,
+          "rating": 1690.8,
           "rank": 2
         },
         {
           "team": "Lazio",
-          "rating": 1672.1,
+          "rating": 1677.8,
           "rank": 3
         },
         {
@@ -1791,32 +2071,32 @@
         },
         {
           "team": "Juventus",
-          "rating": 1636.8,
+          "rating": 1625.6,
           "rank": 5
-        },
-        {
-          "team": "Bologna",
-          "rating": 1612.3,
-          "rank": 6
         },
         {
           "team": "Napoli",
           "rating": 1607.2,
+          "rank": 6
+        },
+        {
+          "team": "Bologna",
+          "rating": 1606.6,
           "rank": 7
         },
         {
           "team": "Atalanta",
-          "rating": 1584.2,
+          "rating": 1590.5,
           "rank": 8
         },
         {
           "team": "Como",
-          "rating": 1580.9,
+          "rating": 1586.6,
           "rank": 9
         },
         {
           "team": "Fiorentina",
-          "rating": 1524.7,
+          "rating": 1517.3,
           "rank": 10
         },
         {
@@ -1826,22 +2106,22 @@
         },
         {
           "team": "Frosinone",
-          "rating": 1495.4,
+          "rating": 1503.2,
           "rank": 12
         },
         {
           "team": "Monza",
-          "rating": 1480.4,
+          "rating": 1491.6,
           "rank": 13
-        },
-        {
-          "team": "Genoa",
-          "rating": 1460.9,
-          "rank": 14
         },
         {
           "team": "Benevento",
           "rating": 1454.8,
+          "rank": 14
+        },
+        {
+          "team": "Genoa",
+          "rating": 1454.6,
           "rank": 15
         },
         {
@@ -1855,23 +2135,23 @@
           "rank": 17
         },
         {
-          "team": "Udinese",
-          "rating": 1447.8,
-          "rank": 18
-        },
-        {
           "team": "Crotone",
           "rating": 1445.4,
-          "rank": 19
+          "rank": 18
         },
         {
           "team": "Spal",
           "rating": 1442.9,
-          "rank": 20
+          "rank": 19
         },
         {
           "team": "Pisa",
           "rating": 1441.1,
+          "rank": 20
+        },
+        {
+          "team": "Udinese",
+          "rating": 1440.1,
           "rank": 21
         },
         {
@@ -1880,23 +2160,23 @@
           "rank": 22
         },
         {
-          "team": "Lecce",
-          "rating": 1426.8,
-          "rank": 23
-        },
-        {
           "team": "Cremonese",
           "rating": 1425.3,
-          "rank": 24
+          "rank": 23
         },
         {
           "team": "Spezia",
           "rating": 1423.5,
-          "rank": 25
+          "rank": 24
         },
         {
           "team": "Parma",
-          "rating": 1414.3,
+          "rating": 1421.6,
+          "rank": 25
+        },
+        {
+          "team": "Lecce",
+          "rating": 1417.2,
           "rank": 26
         },
         {
@@ -1916,7 +2196,7 @@
         },
         {
           "team": "Sassuolo",
-          "rating": 1377.7,
+          "rating": 1387.3,
           "rank": 30
         },
         {
@@ -1927,26 +2207,6 @@
       ],
       "upcoming": [],
       "recent": [
-        {
-          "home": "Lecce",
-          "away": "Atalanta",
-          "date": "2026-11-30",
-          "home_prob": 32.8,
-          "winner": "Atalanta",
-          "home_score": 1,
-          "away_score": 2,
-          "draw_prob": 18.8
-        },
-        {
-          "home": "Cagliari",
-          "away": "Milan",
-          "date": "2026-11-30",
-          "home_prob": 27.6,
-          "winner": "Milan",
-          "home_score": 0,
-          "away_score": 1,
-          "draw_prob": 15.6
-        },
         {
           "home": "Bologna",
           "away": "AS Roma",
@@ -1961,91 +2221,191 @@
           "home": "Monza",
           "away": "Como",
           "date": "2026-12-05",
-          "home_prob": 37.6,
+          "home_prob": 38.1,
           "winner": "Monza",
           "home_score": 2,
           "away_score": 0,
-          "draw_prob": 22.4
+          "draw_prob": 22.7
         },
         {
           "home": "Frosinone",
           "away": "Inter Milan",
           "date": "2026-12-05",
-          "home_prob": 21.2,
+          "home_prob": 21.8,
           "winner": null,
           "home_score": 4,
           "away_score": 4,
-          "draw_prob": 12.2
+          "draw_prob": 12.6
         },
         {
           "home": "Napoli",
           "away": "Lecce",
           "date": "2026-12-05",
-          "home_prob": 74.7,
+          "home_prob": 75.6,
           "winner": "Lecce",
           "home_score": 0,
           "away_score": 1,
-          "draw_prob": 9.6
+          "draw_prob": 9.3
         },
         {
           "home": "Genoa",
           "away": "Torino",
           "date": "2026-12-06",
-          "home_prob": 44.3,
+          "home_prob": 43.4,
           "winner": null,
           "home_score": 2,
           "away_score": 2,
-          "draw_prob": 20.5
+          "draw_prob": 20.9
         },
         {
           "home": "Lazio",
           "away": "Atalanta",
           "date": "2026-12-06",
-          "home_prob": 63.9,
+          "home_prob": 63.8,
           "winner": null,
           "home_score": 2,
           "away_score": 2,
-          "draw_prob": 13.1
+          "draw_prob": 13.2
         },
         {
           "home": "Juventus",
           "away": "Udinese",
           "date": "2026-12-06",
-          "home_prob": 75.5,
+          "home_prob": 75.2,
           "winner": "Juventus",
           "home_score": 4,
           "away_score": 0,
-          "draw_prob": 9.3
+          "draw_prob": 9.4
         },
         {
           "home": "Milan",
           "away": "Parma",
           "date": "2026-12-06",
-          "home_prob": 79.8,
+          "home_prob": 79.2,
           "winner": "Milan",
           "home_score": 1,
           "away_score": 0,
-          "draw_prob": 7.9
+          "draw_prob": 8.1
         },
         {
           "home": "Venezia",
           "away": "Sassuolo",
           "date": "2026-12-07",
-          "home_prob": 55.8,
+          "home_prob": 54.4,
           "winner": "Venezia",
           "home_score": 2,
           "away_score": 1,
-          "draw_prob": 16.0
+          "draw_prob": 16.5
         },
         {
           "home": "Fiorentina",
           "away": "Cagliari",
           "date": "2026-12-07",
-          "home_prob": 64.3,
+          "home_prob": 63.3,
           "winner": "Fiorentina",
           "home_score": 3,
           "away_score": 1,
-          "draw_prob": 13.0
+          "draw_prob": 13.3
+        },
+        {
+          "home": "Udinese",
+          "away": "Frosinone",
+          "date": "2026-12-11",
+          "home_prob": 42.4,
+          "winner": "Frosinone",
+          "home_score": 2,
+          "away_score": 3,
+          "draw_prob": 21.3
+        },
+        {
+          "home": "Cagliari",
+          "away": "Venezia",
+          "date": "2026-12-12",
+          "home_prob": 55.7,
+          "winner": null,
+          "home_score": 0,
+          "away_score": 0,
+          "draw_prob": 16.0
+        },
+        {
+          "home": "Lecce",
+          "away": "Sassuolo",
+          "date": "2026-12-12",
+          "home_prob": 56.0,
+          "winner": "Sassuolo",
+          "home_score": 0,
+          "away_score": 1,
+          "draw_prob": 15.9
+        },
+        {
+          "home": "Como",
+          "away": "Bologna",
+          "date": "2026-12-12",
+          "home_prob": 48.8,
+          "winner": "Como",
+          "home_score": 2,
+          "away_score": 1,
+          "draw_prob": 18.6
+        },
+        {
+          "home": "Lazio",
+          "away": "AS Roma",
+          "date": "2026-12-13",
+          "home_prob": 49.8,
+          "winner": "Lazio",
+          "home_score": 2,
+          "away_score": 1,
+          "draw_prob": 18.2
+        },
+        {
+          "home": "Inter Milan",
+          "away": "Torino",
+          "date": "2026-12-13",
+          "home_prob": 82.9,
+          "winner": null,
+          "home_score": 3,
+          "away_score": 3,
+          "draw_prob": 6.9
+        },
+        {
+          "home": "Parma",
+          "away": "Fiorentina",
+          "date": "2026-12-13",
+          "home_prob": 38.0,
+          "winner": "Parma",
+          "home_score": 1,
+          "away_score": 0,
+          "draw_prob": 22.7
+        },
+        {
+          "home": "Napoli",
+          "away": "Milan",
+          "date": "2026-12-13",
+          "home_prob": 45.5,
+          "winner": null,
+          "home_score": 1,
+          "away_score": 1,
+          "draw_prob": 20.0
+        },
+        {
+          "home": "Atalanta",
+          "away": "Genoa",
+          "date": "2026-12-14",
+          "home_prob": 69.8,
+          "winner": "Atalanta",
+          "home_score": 3,
+          "away_score": 0,
+          "draw_prob": 11.2
+        },
+        {
+          "home": "Juventus",
+          "away": "Monza",
+          "date": "2026-12-14",
+          "home_prob": 69.6,
+          "winner": "Monza",
+          "home_score": 1,
+          "away_score": 2,
+          "draw_prob": 11.2
         }
       ]
     },
@@ -2053,52 +2413,52 @@
       "ratings": [
         {
           "team": "Paris Saint-Germain",
-          "rating": 1767.4,
+          "rating": 1771.1,
           "rank": 1
         },
         {
           "team": "Lille",
-          "rating": 1625.9,
+          "rating": 1612.7,
           "rank": 2
         },
         {
           "team": "AS Monaco",
-          "rating": 1621.8,
+          "rating": 1611.6,
           "rank": 3
         },
         {
           "team": "Olympique de Marseille",
-          "rating": 1602.9,
+          "rating": 1611.2,
           "rank": 4
         },
         {
           "team": "Lens",
-          "rating": 1595.7,
+          "rating": 1604.0,
           "rank": 5
         },
         {
           "team": "Olympique Lyonnais",
-          "rating": 1590.0,
+          "rating": 1581.7,
           "rank": 6
         },
         {
-          "team": "Nice",
-          "rating": 1578.0,
+          "team": "Rennes",
+          "rating": 1572.1,
           "rank": 7
         },
         {
-          "team": "Paris FC",
-          "rating": 1573.0,
+          "team": "Nice",
+          "rating": 1569.7,
           "rank": 8
         },
         {
-          "team": "Rennes",
-          "rating": 1561.9,
+          "team": "Paris FC",
+          "rating": 1569.3,
           "rank": 9
         },
         {
           "team": "Brest",
-          "rating": 1560.0,
+          "rating": 1548.7,
           "rank": 10
         },
         {
@@ -2117,13 +2477,13 @@
           "rank": 13
         },
         {
-          "team": "Le Mans",
-          "rating": 1487.2,
+          "team": "Lorient",
+          "rating": 1483.4,
           "rank": 14
         },
         {
-          "team": "Strasbourg",
-          "rating": 1473.4,
+          "team": "Le Mans",
+          "rating": 1476.1,
           "rank": 15
         },
         {
@@ -2132,8 +2492,8 @@
           "rank": 16
         },
         {
-          "team": "Lorient",
-          "rating": 1470.2,
+          "team": "Strasbourg",
+          "rating": 1465.6,
           "rank": 17
         },
         {
@@ -2178,12 +2538,12 @@
         },
         {
           "team": "Le Havre",
-          "rating": 1399.9,
+          "rating": 1411.0,
           "rank": 26
         },
         {
           "team": "Troyes",
-          "rating": 1389.0,
+          "rating": 1400.3,
           "rank": 27
         },
         {
@@ -2193,7 +2553,7 @@
         },
         {
           "team": "Angers",
-          "rating": 1344.8,
+          "rating": 1352.5,
           "rank": 29
         }
       ],
@@ -2203,91 +2563,181 @@
           "home": "Toulouse",
           "away": "Paris Saint-Germain",
           "date": "2026-12-04",
-          "home_prob": 23.1,
+          "home_prob": 22.8,
           "winner": "Paris Saint-Germain",
           "home_score": 0,
           "away_score": 2,
-          "draw_prob": 12.5
+          "draw_prob": 12.4
         },
         {
           "home": "Lille",
           "away": "Auxerre",
           "date": "2026-12-05",
-          "home_prob": 74.1,
+          "home_prob": 72.7,
           "winner": null,
           "home_score": 1,
           "away_score": 1,
-          "draw_prob": 9.6
+          "draw_prob": 10.0
         },
         {
           "home": "Lens",
           "away": "Le Havre",
           "date": "2026-12-05",
-          "home_prob": 75.9,
+          "home_prob": 75.6,
           "winner": "Le Havre",
           "home_score": 0,
           "away_score": 1,
-          "draw_prob": 9.0
+          "draw_prob": 9.1
         },
         {
           "home": "AS Monaco",
           "away": "Angers",
           "date": "2026-12-05",
-          "home_prob": 82.8,
+          "home_prob": 81.4,
           "winner": "AS Monaco",
           "home_score": 2,
           "away_score": 1,
-          "draw_prob": 6.9
+          "draw_prob": 7.3
         },
         {
           "home": "Paris FC",
           "away": "Le Mans",
           "date": "2026-12-05",
-          "home_prob": 63.5,
+          "home_prob": 64.4,
           "winner": null,
           "home_score": 0,
           "away_score": 0,
-          "draw_prob": 12.8
+          "draw_prob": 12.5
         },
         {
           "home": "Strasbourg",
           "away": "Lorient",
           "date": "2026-12-05",
-          "home_prob": 52.1,
+          "home_prob": 49.1,
           "winner": "Lorient",
           "home_score": 0,
           "away_score": 2,
-          "draw_prob": 16.5
+          "draw_prob": 17.5
         },
         {
           "home": "Troyes",
           "away": "Olympique Lyonnais",
           "date": "2026-12-06",
-          "home_prob": 28.8,
+          "home_prob": 30.6,
           "winner": "Olympique Lyonnais",
           "home_score": 1,
           "away_score": 2,
-          "draw_prob": 15.1
+          "draw_prob": 16.1
         },
         {
           "home": "Rennes",
           "away": "Brest",
           "date": "2026-12-06",
-          "home_prob": 52.0,
+          "home_prob": 55.0,
           "winner": "Rennes",
           "home_score": 4,
           "away_score": 3,
-          "draw_prob": 16.5
+          "draw_prob": 15.5
         },
         {
           "home": "Olympique de Marseille",
           "away": "Nice",
           "date": "2026-12-06",
-          "home_prob": 55.2,
+          "home_prob": 57.5,
           "winner": "Olympique de Marseille",
           "home_score": 1,
           "away_score": 0,
-          "draw_prob": 15.4
+          "draw_prob": 14.7
+        },
+        {
+          "home": "Auxerre",
+          "away": "Toulouse",
+          "date": "2026-12-11",
+          "home_prob": 43.6,
+          "winner": null,
+          "home_score": 1,
+          "away_score": 1,
+          "draw_prob": 19.5
+        },
+        {
+          "home": "Paris Saint-Germain",
+          "away": "Paris FC",
+          "date": "2026-12-12",
+          "home_prob": 76.5,
+          "winner": "Paris Saint-Germain",
+          "home_score": 2,
+          "away_score": 0,
+          "draw_prob": 8.8
+        },
+        {
+          "home": "Angers",
+          "away": "Strasbourg",
+          "date": "2026-12-12",
+          "home_prob": 36.9,
+          "winner": "Angers",
+          "home_score": 1,
+          "away_score": 0,
+          "draw_prob": 19.6
+        },
+        {
+          "home": "Brest",
+          "away": "Troyes",
+          "date": "2026-12-12",
+          "home_prob": 71.0,
+          "winner": "Troyes",
+          "home_score": 0,
+          "away_score": 1,
+          "draw_prob": 10.5
+        },
+        {
+          "home": "Le Havre",
+          "away": "Le Mans",
+          "date": "2026-12-12",
+          "home_prob": 42.2,
+          "winner": "Le Havre",
+          "home_score": 2,
+          "away_score": 0,
+          "draw_prob": 20.1
+        },
+        {
+          "home": "Nice",
+          "away": "Lens",
+          "date": "2026-12-12",
+          "home_prob": 46.7,
+          "winner": "Lens",
+          "home_score": 1,
+          "away_score": 2,
+          "draw_prob": 18.4
+        },
+        {
+          "home": "Lorient",
+          "away": "Lille",
+          "date": "2026-12-13",
+          "home_prob": 35.5,
+          "winner": "Lorient",
+          "home_score": 2,
+          "away_score": 0,
+          "draw_prob": 18.7
+        },
+        {
+          "home": "Rennes",
+          "away": "AS Monaco",
+          "date": "2026-12-13",
+          "home_prob": 46.0,
+          "winner": "Rennes",
+          "home_score": 4,
+          "away_score": 2,
+          "draw_prob": 18.7
+        },
+        {
+          "home": "Olympique Lyonnais",
+          "away": "Olympique de Marseille",
+          "date": "2026-12-13",
+          "home_prob": 47.4,
+          "winner": "Olympique de Marseille",
+          "home_score": 1,
+          "away_score": 2,
+          "draw_prob": 18.1
         }
       ]
     },
