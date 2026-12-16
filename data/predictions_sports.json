@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-15T10:48:01.813118+00:00",
+    "updated": "2026-12-16T04:55:42.775877+00:00",
     "version": "2.0.0",
     "engine": "TELO v2 \u2014 Margin-adjusted ELO with home advantage and season regression"
   },
@@ -650,7 +650,7 @@
         },
         {
           "team": "Tottenham",
-          "rating": 1557.3,
+          "rating": 1557.2,
           "rank": 8
         },
         {
@@ -886,16 +886,6 @@
       ],
       "upcoming": [],
       "recent": [
-        {
-          "home": "Coventry City",
-          "away": "Ipswich Town",
-          "date": "2026-12-01",
-          "home_prob": 51.0,
-          "winner": "Coventry City",
-          "home_score": 2,
-          "away_score": 0,
-          "draw_prob": 16.5
-        },
         {
           "home": "Chelsea",
           "away": "Crystal Palace",
@@ -1197,7 +1187,7 @@
         },
         {
           "team": "Real Madrid",
-          "rating": 1774.6,
+          "rating": 1774.5,
           "rank": 2
         },
         {
