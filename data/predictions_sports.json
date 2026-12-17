@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-16T22:59:42.318621+00:00",
+    "updated": "2026-12-17T09:56:36.312269+00:00",
     "version": "2.0.0",
     "engine": "TELO v2 \u2014 Margin-adjusted ELO with home advantage and season regression"
   },
@@ -887,86 +887,6 @@
       "upcoming": [],
       "recent": [
         {
-          "home": "Chelsea",
-          "away": "Crystal Palace",
-          "date": "2026-12-02",
-          "home_prob": 62.7,
-          "winner": "Chelsea",
-          "home_score": 2,
-          "away_score": 1,
-          "draw_prob": 12.7
-        },
-        {
-          "home": "Hull City",
-          "away": "Nottingham Forest",
-          "date": "2026-12-02",
-          "home_prob": 60.8,
-          "winner": null,
-          "home_score": 1,
-          "away_score": 1,
-          "draw_prob": 13.3
-        },
-        {
-          "home": "Liverpool",
-          "away": "Sunderland",
-          "date": "2026-12-02",
-          "home_prob": 76.9,
-          "winner": "Liverpool",
-          "home_score": 2,
-          "away_score": 1,
-          "draw_prob": 8.5
-        },
-        {
-          "home": "Manchester City",
-          "away": "Leeds United",
-          "date": "2026-12-02",
-          "home_prob": 81.2,
-          "winner": "Manchester City",
-          "home_score": 2,
-          "away_score": 0,
-          "draw_prob": 7.2
-        },
-        {
-          "home": "Aston Villa",
-          "away": "Everton",
-          "date": "2026-12-02",
-          "home_prob": 70.9,
-          "winner": "Aston Villa",
-          "home_score": 2,
-          "away_score": 1,
-          "draw_prob": 10.3
-        },
-        {
-          "home": "Bournemouth",
-          "away": "Brighton & Hove Albion",
-          "date": "2026-12-02",
-          "home_prob": 45.4,
-          "winner": null,
-          "home_score": 0,
-          "away_score": 0,
-          "draw_prob": 18.4
-        },
-        {
-          "home": "Brentford",
-          "away": "Arsenal",
-          "date": "2026-12-02",
-          "home_prob": 31.9,
-          "winner": null,
-          "home_score": 1,
-          "away_score": 1,
-          "draw_prob": 16.1
-        },
-        {
-          "home": "Newcastle",
-          "away": "Manchester United",
-          "date": "2026-12-02",
-          "home_prob": 57.8,
-          "winner": "Newcastle",
-          "home_score": 2,
-          "away_score": 1,
-          "draw_prob": 14.2
-        },
-        {
           "home": "Tottenham",
           "away": "Fulham",
           "date": "2026-12-03",
@@ -1493,26 +1413,6 @@
       ],
       "upcoming": [],
       "recent": [
-        {
-          "home": "Sociedad",
-          "away": "Real Madrid",
-          "date": "2026-12-02",
-          "home_prob": 25.6,
-          "winner": "Real Madrid",
-          "home_score": 0,
-          "away_score": 4,
-          "draw_prob": 14.2
-        },
-        {
-          "home": "Barcelona",
-          "away": "Atletico Madrid",
-          "date": "2026-12-02",
-          "home_prob": 69.0,
-          "winner": "Barcelona",
-          "home_score": 2,
-          "away_score": 1,
-          "draw_prob": 11.4
-        },
         {
           "home": "Alaves",
           "away": "Espanyol",
