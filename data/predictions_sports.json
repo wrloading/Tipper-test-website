@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-17T23:58:43.650844+00:00",
+    "updated": "2026-12-18T04:30:31.987148+00:00",
     "version": "2.0.0",
     "engine": "TELO v2 \u2014 Margin-adjusted ELO with home advantage and season regression"
   },
@@ -886,16 +886,6 @@
       ],
       "upcoming": [],
       "recent": [
-        {
-          "home": "Tottenham",
-          "away": "Fulham",
-          "date": "2026-12-03",
-          "home_prob": 63.9,
-          "winner": null,
-          "home_score": 1,
-          "away_score": 1,
-          "draw_prob": 12.3
-        },
         {
           "home": "Chelsea",
           "away": "Liverpool",
