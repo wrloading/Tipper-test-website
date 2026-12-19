@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-18T20:52:41.371317+00:00",
+    "updated": "2026-12-19T00:12:55.177944+00:00",
     "version": "2.0.0",
     "engine": "TELO v2 \u2014 Margin-adjusted ELO with home advantage and season regression"
   },
@@ -1404,16 +1404,6 @@
       "upcoming": [],
       "recent": [
         {
-          "home": "Alaves",
-          "away": "Espanyol",
-          "date": "2026-12-04",
-          "home_prob": 55.5,
-          "winner": null,
-          "home_score": 2,
-          "away_score": 2,
-          "draw_prob": 15.7
-        },
-        {
           "home": "Santander",
           "away": "Deportivo La Coruna",
           "date": "2026-12-05",
@@ -1746,16 +1736,6 @@
       "upcoming": [],
       "recent": [
         {
-          "home": "Bayern Munich",
-          "away": "Paderborn",
-          "date": "2026-12-04",
-          "home_prob": 83.6,
-          "winner": "Bayern Munich",
-          "home_score": 1,
-          "away_score": 0,
-          "draw_prob": 6.3
-        },
-        {
           "home": "Augsburg",
           "away": "FC Koln",
           "date": "2026-12-05",
@@ -2087,16 +2067,6 @@
       ],
       "upcoming": [],
       "recent": [
-        {
-          "home": "Bologna",
-          "away": "AS Roma",
-          "date": "2026-12-04",
-          "home_prob": 39.3,
-          "winner": "Bologna",
-          "home_score": 1,
-          "away_score": 0,
-          "draw_prob": 22.7
-        },
         {
           "home": "Monza",
           "away": "Como",
@@ -2439,16 +2409,6 @@
       ],
       "upcoming": [],
       "recent": [
-        {
-          "home": "Toulouse",
-          "away": "Paris Saint-Germain",
-          "date": "2026-12-04",
-          "home_prob": 22.8,
-          "winner": "Paris Saint-Germain",
-          "home_score": 0,
-          "away_score": 2,
-          "draw_prob": 12.4
-        },
         {
           "home": "Lille",
           "away": "Auxerre",
