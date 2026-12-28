@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-27T20:56:48.997085+00:00",
+    "updated": "2026-12-28T00:46:48.496803+00:00",
     "version": "2.0.0",
     "engine": "TELO v2 \u2014 Margin-adjusted ELO with home advantage and season regression"
   },
@@ -887,56 +887,6 @@
       "upcoming": [],
       "recent": [
         {
-          "home": "Arsenal",
-          "away": "Bournemouth",
-          "date": "2026-12-13",
-          "home_prob": 75.4,
-          "winner": "Arsenal",
-          "home_score": 4,
-          "away_score": 1,
-          "draw_prob": 8.9
-        },
-        {
-          "home": "Brighton & Hove Albion",
-          "away": "Everton",
-          "date": "2026-12-13",
-          "home_prob": 69.7,
-          "winner": "Brighton & Hove Albion",
-          "home_score": 2,
-          "away_score": 1,
-          "draw_prob": 10.6
-        },
-        {
-          "home": "Sunderland",
-          "away": "Nottingham Forest",
-          "date": "2026-12-13",
-          "home_prob": 48.4,
-          "winner": null,
-          "home_score": 2,
-          "away_score": 2,
-          "draw_prob": 17.4
-        },
-        {
-          "home": "Coventry City",
-          "away": "Aston Villa",
-          "date": "2026-12-13",
-          "home_prob": 32.6,
-          "winner": "Aston Villa",
-          "home_score": 0,
-          "away_score": 6,
-          "draw_prob": 16.5
-        },
-        {
-          "home": "Crystal Palace",
-          "away": "Manchester United",
-          "date": "2026-12-13",
-          "home_prob": 41.4,
-          "winner": "Crystal Palace",
-          "home_score": 2,
-          "away_score": 1,
-          "draw_prob": 20.0
-        },
-        {
           "home": "Hull City",
           "away": "Tottenham",
           "date": "2026-12-14",
@@ -1364,46 +1314,6 @@
       "upcoming": [],
       "recent": [
         {
-          "home": "Atletico Madrid",
-          "away": "Valencia",
-          "date": "2026-12-13",
-          "home_prob": 74.1,
-          "winner": null,
-          "home_score": 2,
-          "away_score": 2,
-          "draw_prob": 9.8
-        },
-        {
-          "home": "Deportivo La Coruna",
-          "away": "Athletic Club",
-          "date": "2026-12-13",
-          "home_prob": 40.7,
-          "winner": null,
-          "home_score": 1,
-          "away_score": 1,
-          "draw_prob": 21.2
-        },
-        {
-          "home": "Sociedad",
-          "away": "Getafe",
-          "date": "2026-12-13",
-          "home_prob": 68.5,
-          "winner": "Sociedad",
-          "home_score": 2,
-          "away_score": 0,
-          "draw_prob": 11.5
-        },
-        {
-          "home": "Real Madrid",
-          "away": "Osasuna",
-          "date": "2026-12-13",
-          "home_prob": 88.0,
-          "winner": "Real Madrid",
-          "home_score": 5,
-          "away_score": 0,
-          "draw_prob": 5.4
-        },
-        {
           "home": "Espanyol",
           "away": "Celta Vigo",
           "date": "2026-12-14",
@@ -1656,36 +1566,6 @@
       "upcoming": [],
       "recent": [
         {
-          "home": "Mainz",
-          "away": "Freiburg",
-          "date": "2026-12-13",
-          "home_prob": 38.7,
-          "winner": "Freiburg",
-          "home_score": 1,
-          "away_score": 4,
-          "draw_prob": 19.2
-        },
-        {
-          "home": "Hoffenheim",
-          "away": "Bayern Munich",
-          "date": "2026-12-13",
-          "home_prob": 28.0,
-          "winner": "Hoffenheim",
-          "home_score": 3,
-          "away_score": 1,
-          "draw_prob": 13.7
-        },
-        {
-          "home": "Werder Bremen",
-          "away": "Bayer Leverkusen",
-          "date": "2026-12-13",
-          "home_prob": 25.9,
-          "winner": "Bayer Leverkusen",
-          "home_score": 0,
-          "away_score": 3,
-          "draw_prob": 12.8
-        },
-        {
           "home": "Bayern Munich",
           "away": "Werder Bremen",
           "date": "2026-12-18",
@@ -1937,46 +1817,6 @@
       ],
       "upcoming": [],
       "recent": [
-        {
-          "home": "Lazio",
-          "away": "AS Roma",
-          "date": "2026-12-13",
-          "home_prob": 54.4,
-          "winner": "Lazio",
-          "home_score": 2,
-          "away_score": 1,
-          "draw_prob": 16.5
-        },
-        {
-          "home": "Inter Milan",
-          "away": "Torino",
-          "date": "2026-12-13",
-          "home_prob": 83.0,
-          "winner": null,
-          "home_score": 3,
-          "away_score": 3,
-          "draw_prob": 6.9
-        },
-        {
-          "home": "Parma",
-          "away": "Fiorentina",
-          "date": "2026-12-13",
-          "home_prob": 38.0,
-          "winner": "Parma",
-          "home_score": 1,
-          "away_score": 0,
-          "draw_prob": 22.6
-        },
-        {
-          "home": "Napoli",
-          "away": "Milan",
-          "date": "2026-12-13",
-          "home_prob": 45.5,
-          "winner": null,
-          "home_score": 1,
-          "away_score": 1,
-          "draw_prob": 20.0
-        },
         {
           "home": "Atalanta",
           "away": "Genoa",
@@ -2248,38 +2088,7 @@
         }
       ],
       "upcoming": [],
-      "recent": [
-        {
-          "home": "Lorient",
-          "away": "Lille",
-          "date": "2026-12-13",
-          "home_prob": 35.5,
-          "winner": "Lorient",
-          "home_score": 2,
-          "away_score": 0,
-          "draw_prob": 18.7
-        },
-        {
-          "home": "Rennes",
-          "away": "AS Monaco",
-          "date": "2026-12-13",
-          "home_prob": 46.0,
-          "winner": "Rennes",
-          "home_score": 4,
-          "away_score": 2,
-          "draw_prob": 18.7
-        },
-        {
-          "home": "Olympique Lyonnais",
-          "away": "Olympique de Marseille",
-          "date": "2026-12-13",
-          "home_prob": 47.4,
-          "winner": "Olympique de Marseille",
-          "home_score": 1,
-          "away_score": 2,
-          "draw_prob": 18.1
-        }
-      ]
+      "recent": []
     },
     "mls": {
       "ratings": [
