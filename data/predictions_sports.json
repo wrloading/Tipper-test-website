@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-30T18:31:15.911737+00:00",
+    "updated": "2026-12-31T13:33:27.309129+00:00",
     "version": "2.0.0",
     "engine": "TELO v2 \u2014 Margin-adjusted ELO with home advantage and season regression"
   },
@@ -620,17 +620,17 @@
         },
         {
           "team": "Arsenal",
-          "rating": 1727.3,
+          "rating": 1730.5,
           "rank": 2
         },
         {
           "team": "Liverpool",
-          "rating": 1677.1,
+          "rating": 1691.6,
           "rank": 3
         },
         {
           "team": "Aston Villa",
-          "rating": 1614.2,
+          "rating": 1599.6,
           "rank": 4
         },
         {
@@ -649,68 +649,68 @@
           "rank": 7
         },
         {
-          "team": "Hull City",
-          "rating": 1546.3,
+          "team": "Brentford",
+          "rating": 1553.7,
           "rank": 8
         },
         {
-          "team": "Brentford",
-          "rating": 1543.5,
+          "team": "Chelsea",
+          "rating": 1545.6,
           "rank": 9
         },
         {
-          "team": "Chelsea",
-          "rating": 1529.7,
+          "team": "Bournemouth",
+          "rating": 1539.9,
           "rank": 10
         },
         {
-          "team": "Bournemouth",
-          "rating": 1529.0,
+          "team": "Leeds United",
+          "rating": 1531.6,
           "rank": 11
         },
         {
           "team": "Manchester United",
-          "rating": 1523.4,
+          "rating": 1530.6,
           "rank": 12
+        },
+        {
+          "team": "Hull City",
+          "rating": 1522.5,
+          "rank": 13
         },
         {
           "team": "Sutton",
           "rating": 1517.0,
-          "rank": 13
+          "rank": 14
         },
         {
           "team": "Southend",
           "rating": 1513.5,
-          "rank": 14
+          "rank": 15
         },
         {
           "team": "Harrogate",
           "rating": 1510.7,
-          "rank": 15
+          "rank": 16
         },
         {
           "team": "Hornchurch",
           "rating": 1510.7,
-          "rank": 16
+          "rank": 17
         },
         {
           "team": "Hartlepool",
           "rating": 1508.5,
-          "rank": 17
+          "rank": 18
         },
         {
           "team": "Aldershot",
           "rating": 1508.5,
-          "rank": 18
+          "rank": 19
         },
         {
           "team": "Worthing",
           "rating": 1508.5,
-          "rank": 19
-        },
-        {
-          "team": "Leeds United",
-          "rating": 1507.8,
           "rank": 20
         },
         {
@@ -804,18 +804,18 @@
           "rank": 38
         },
         {
-          "team": "Sunderland",
-          "rating": 1477.6,
-          "rank": 39
-        },
-        {
           "team": "Nottingham Forest",
           "rating": 1477.4,
-          "rank": 40
+          "rank": 39
         },
         {
           "team": "Leicester City",
           "rating": 1475.8,
+          "rank": 40
+        },
+        {
+          "team": "Sunderland",
+          "rating": 1470.4,
           "rank": 41
         },
         {
@@ -824,28 +824,28 @@
           "rank": 42
         },
         {
-          "team": "Crystal Palace",
-          "rating": 1447.5,
+          "team": "Fulham",
+          "rating": 1438.9,
           "rank": 43
         },
         {
-          "team": "Ipswich Town",
-          "rating": 1445.3,
+          "team": "Crystal Palace",
+          "rating": 1436.6,
           "rank": 44
-        },
-        {
-          "team": "Fulham",
-          "rating": 1442.2,
-          "rank": 45
-        },
-        {
-          "team": "Coventry City",
-          "rating": 1439.3,
-          "rank": 46
         },
         {
           "team": "Everton",
           "rating": 1429.5,
+          "rank": 45
+        },
+        {
+          "team": "Ipswich Town",
+          "rating": 1429.4,
+          "rank": 46
+        },
+        {
+          "team": "Coventry City",
+          "rating": 1429.1,
           "rank": 47
         },
         {
@@ -890,61 +890,61 @@
           "home": "Brentford",
           "away": "Newcastle",
           "date": "2026-12-19",
-          "home_prob": 46.5,
+          "home_prob": 48.0,
           "winner": "Newcastle",
           "home_score": 1,
           "away_score": 4,
-          "draw_prob": 18.0
+          "draw_prob": 17.5
         },
         {
           "home": "Bournemouth",
           "away": "Coventry City",
           "date": "2026-12-19",
-          "home_prob": 63.6,
+          "home_prob": 66.3,
           "winner": null,
           "home_score": 1,
           "away_score": 1,
-          "draw_prob": 12.4
+          "draw_prob": 11.6
         },
         {
           "home": "Leeds United",
           "away": "Fulham",
           "date": "2026-12-19",
-          "home_prob": 60.5,
+          "home_prob": 64.0,
           "winner": "Leeds United",
           "home_score": 3,
           "away_score": 0,
-          "draw_prob": 13.4
+          "draw_prob": 12.3
         },
         {
           "home": "Manchester City",
           "away": "Hull City",
           "date": "2026-12-19",
-          "home_prob": 78.3,
+          "home_prob": 80.4,
           "winner": "Manchester City",
           "home_score": 2,
           "away_score": 1,
-          "draw_prob": 8.1
+          "draw_prob": 7.5
         },
         {
           "home": "Liverpool",
           "away": "Tottenham",
           "date": "2026-12-19",
-          "home_prob": 67.2,
+          "home_prob": 68.9,
           "winner": "Liverpool",
           "home_score": 2,
           "away_score": 1,
-          "draw_prob": 11.4
+          "draw_prob": 10.8
         },
         {
           "home": "Brighton & Hove Albion",
           "away": "Ipswich Town",
           "date": "2026-12-20",
-          "home_prob": 71.0,
+          "home_prob": 72.7,
           "winner": "Brighton & Hove Albion",
           "home_score": 4,
           "away_score": 0,
-          "draw_prob": 10.2
+          "draw_prob": 9.7
         },
         {
           "home": "Nottingham Forest",
@@ -960,91 +960,91 @@
           "home": "Sunderland",
           "away": "Crystal Palace",
           "date": "2026-12-20",
-          "home_prob": 55.6,
+          "home_prob": 56.1,
           "winner": null,
           "home_score": 2,
           "away_score": 2,
-          "draw_prob": 14.9
+          "draw_prob": 14.8
         },
         {
           "home": "Arsenal",
           "away": "Manchester United",
           "date": "2026-12-20",
-          "home_prob": 76.5,
+          "home_prob": 76.1,
           "winner": "Arsenal",
           "home_score": 3,
           "away_score": 2,
-          "draw_prob": 8.6
+          "draw_prob": 8.7
         },
         {
           "home": "Chelsea",
           "away": "Aston Villa",
           "date": "2026-12-21",
-          "home_prob": 39.3,
+          "home_prob": 43.4,
           "winner": "Aston Villa",
           "home_score": 0,
           "away_score": 2,
-          "draw_prob": 20.4
+          "draw_prob": 19.2
         },
         {
           "home": "Aston Villa",
           "away": "Leeds United",
           "date": "2026-12-26",
-          "home_prob": 65.7,
+          "home_prob": 60.8,
           "winner": "Aston Villa",
           "home_score": 2,
           "away_score": 0,
-          "draw_prob": 11.8
+          "draw_prob": 13.3
         },
         {
           "home": "Everton",
           "away": "Sunderland",
           "date": "2026-12-26",
-          "home_prob": 44.3,
+          "home_prob": 45.4,
           "winner": "Sunderland",
           "home_score": 0,
           "away_score": 2,
-          "draw_prob": 18.8
+          "draw_prob": 18.4
         },
         {
           "home": "Fulham",
           "away": "Brighton & Hove Albion",
           "date": "2026-12-26",
-          "home_prob": 33.0,
+          "home_prob": 32.6,
           "winner": "Brighton & Hove Albion",
           "home_score": 0,
           "away_score": 4,
-          "draw_prob": 16.6
+          "draw_prob": 16.5
         },
         {
           "home": "Ipswich Town",
           "away": "Brentford",
           "date": "2026-12-26",
-          "home_prob": 38.1,
+          "home_prob": 35.7,
           "winner": null,
           "home_score": 0,
           "away_score": 0,
-          "draw_prob": 19.6
+          "draw_prob": 18.2
         },
         {
           "home": "Tottenham",
           "away": "Bournemouth",
           "date": "2026-12-26",
-          "home_prob": 55.6,
+          "home_prob": 54.0,
           "winner": "Tottenham",
           "home_score": 1,
           "away_score": 0,
-          "draw_prob": 14.9
+          "draw_prob": 15.4
         },
         {
           "home": "Hull City",
           "away": "Liverpool",
           "date": "2026-12-26",
-          "home_prob": 35.1,
+          "home_prob": 31.5,
           "winner": null,
           "home_score": 1,
           "away_score": 1,
-          "draw_prob": 17.8
+          "draw_prob": 15.9
         },
         {
           "home": "Newcastle",
@@ -1060,31 +1060,131 @@
           "home": "Coventry City",
           "away": "Chelsea",
           "date": "2026-12-27",
-          "home_prob": 38.8,
+          "home_prob": 36.5,
           "winner": "Chelsea",
           "home_score": 1,
           "away_score": 3,
-          "draw_prob": 20.0
+          "draw_prob": 18.6
         },
         {
           "home": "Manchester United",
           "away": "Nottingham Forest",
           "date": "2026-12-27",
-          "home_prob": 57.8,
+          "home_prob": 58.8,
           "winner": "Manchester United",
           "home_score": 2,
           "away_score": 0,
-          "draw_prob": 14.2
+          "draw_prob": 13.9
         },
         {
           "home": "Crystal Palace",
           "away": "Arsenal",
           "date": "2026-12-27",
-          "home_prob": 21.3,
+          "home_prob": 20.1,
           "winner": null,
           "home_score": 1,
           "away_score": 1,
-          "draw_prob": 11.3
+          "draw_prob": 10.8
+        },
+        {
+          "home": "Hull City",
+          "away": "Leeds United",
+          "date": "2026-12-29",
+          "home_prob": 50.0,
+          "winner": "Leeds United",
+          "home_score": 0,
+          "away_score": 5,
+          "draw_prob": 16.8
+        },
+        {
+          "home": "Tottenham",
+          "away": "Brighton & Hove Albion",
+          "date": "2026-12-29",
+          "home_prob": 45.9,
+          "winner": null,
+          "home_score": 1,
+          "away_score": 1,
+          "draw_prob": 18.2
+        },
+        {
+          "home": "Everton",
+          "away": "Manchester City",
+          "date": "2026-12-29",
+          "home_prob": 16.5,
+          "winner": null,
+          "home_score": 0,
+          "away_score": 0,
+          "draw_prob": 9.3
+        },
+        {
+          "home": "Coventry City",
+          "away": "Brentford",
+          "date": "2026-12-30",
+          "home_prob": 35.7,
+          "winner": "Brentford",
+          "home_score": 1,
+          "away_score": 3,
+          "draw_prob": 18.1
+        },
+        {
+          "home": "Crystal Palace",
+          "away": "Bournemouth",
+          "date": "2026-12-30",
+          "home_prob": 37.6,
+          "winner": "Bournemouth",
+          "home_score": 0,
+          "away_score": 2,
+          "draw_prob": 19.3
+        },
+        {
+          "home": "Fulham",
+          "away": "Arsenal",
+          "date": "2026-12-30",
+          "home_prob": 20.3,
+          "winner": "Arsenal",
+          "home_score": 1,
+          "away_score": 2,
+          "draw_prob": 10.9
+        },
+        {
+          "home": "Manchester United",
+          "away": "Sunderland",
+          "date": "2026-12-30",
+          "home_prob": 59.7,
+          "winner": "Manchester United",
+          "home_score": 2,
+          "away_score": 0,
+          "draw_prob": 13.6
+        },
+        {
+          "home": "Newcastle",
+          "away": "Nottingham Forest",
+          "date": "2026-12-30",
+          "home_prob": 64.8,
+          "winner": null,
+          "home_score": 2,
+          "away_score": 2,
+          "draw_prob": 12.1
+        },
+        {
+          "home": "Aston Villa",
+          "away": "Liverpool",
+          "date": "2026-12-30",
+          "home_prob": 38.6,
+          "winner": "Liverpool",
+          "home_score": 2,
+          "away_score": 5,
+          "draw_prob": 19.9
+        },
+        {
+          "home": "Ipswich Town",
+          "away": "Chelsea",
+          "date": "2026-12-30",
+          "home_prob": 36.5,
+          "winner": "Chelsea",
+          "home_score": 0,
+          "away_score": 4,
+          "draw_prob": 18.6
         }
       ]
     },
