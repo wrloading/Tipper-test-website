@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2027-01-01T22:49:06.216312+00:00",
+    "updated": "2027-01-02T03:12:51.860466+00:00",
     "version": "2.0.0",
     "engine": "TELO v2 \u2014 Margin-adjusted ELO with home advantage and season regression"
   },
@@ -1746,16 +1746,6 @@
       "upcoming": [],
       "recent": [
         {
-          "home": "Bayern Munich",
-          "away": "Werder Bremen",
-          "date": "2026-12-18",
-          "home_prob": 81.4,
-          "winner": "Bayern Munich",
-          "home_score": 2,
-          "away_score": 0,
-          "draw_prob": 7.0
-        },
-        {
           "home": "Augsburg",
           "away": "Paderborn",
           "date": "2026-12-19",
@@ -1997,26 +1987,6 @@
       ],
       "upcoming": [],
       "recent": [
-        {
-          "home": "Frosinone",
-          "away": "Lazio",
-          "date": "2026-12-18",
-          "home_prob": 29.1,
-          "winner": "Lazio",
-          "home_score": 2,
-          "away_score": 6,
-          "draw_prob": 16.5
-        },
-        {
-          "home": "Lecce",
-          "away": "Inter Milan",
-          "date": "2026-12-18",
-          "home_prob": 14.6,
-          "winner": "Inter Milan",
-          "home_score": 1,
-          "away_score": 5,
-          "draw_prob": 9.0
-        },
         {
           "home": "Sassuolo",
           "away": "Parma",
